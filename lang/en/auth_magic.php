@@ -21,6 +21,7 @@
  * @copyright  2023 bdecent gmbh <https://bdecent.de>
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 $string['anymethod'] = "Any method";
 $string['authmethod_desc'] = 'Magic only: only accounts with the login method Magic authentication can use magic links. Accounts with other login methods that ask for one are told to log in as usual. Any method: accounts of all enabled login methods (for example Manual accounts or OAuth 2) can use magic links too, including administrators, who can then log in with access to their mailbox alone. Web service accounts and the guest account never can. Going back to Magic only deletes the links of other login methods.';
 $string['backtologin'] = 'Back to the login page';
