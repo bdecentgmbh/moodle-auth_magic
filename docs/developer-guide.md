@@ -74,7 +74,7 @@ Pro is a separate plugin with the same component. It builds on the functions abo
 signatures: `auth_magic_sent_loginlink_touser()`, `auth_magic_get_email_user()`,
 `auth_magic_messagetouser()`, `auth_magic_get_user_login_link()`,
 `auth_plugin_magic::create_magic_instance()`, `update_new_loginkey()` and `check_userkey_type()`.
-The 2026102400 upgrade step deletes invitation keys, which free never sends; Pro must not run it.
+The 2026120300 upgrade step deletes invitation keys, which free never sends; Pro must not run it.
 
 ## Tests
 

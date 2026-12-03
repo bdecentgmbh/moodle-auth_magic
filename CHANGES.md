@@ -1,6 +1,6 @@
 # Changes
 
-## 1.7 (2026102400)
+## 1.7 (2026120300)
 
 - Moodle 4.5 to 5.3; Moodle 4.5 is now the minimum.
 - Security: link requests give the same answer for every account, so they no longer tell whether an
@@ -32,6 +32,8 @@
   login method can reset passwords.
 - Every setting is explained on the settings page, and the documentation has administrator, student
   and developer guides.
+- Thanks to [Wunderbyte](https://www.wunderbyte.at) (Mona Shakibapour, David Bogner) for their work on
+  Moodle 5.2 and 5.3 compatibility (#11).
 - Links follow changes of the site URL, unused invitation keys are no longer created, and the links
   table is indexed.
 

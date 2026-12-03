@@ -44,7 +44,8 @@ function xmldb_auth_magic_upgrade($oldversion) {
         upgrade_plugin_savepoint(true, 2023032000, 'auth', 'magic');
     }
 
-    if ($oldversion < 2026102400) {
+    // Sites with the Wunderbyte version 1.1.0 (2026110600) need this step too.
+    if ($oldversion < 2026120300) {
         $table = new xmldb_table('auth_magic_loginlinks');
 
         // A user has one magic link. Keep the newest of any duplicates, so that userid can be unique.
@@ -94,7 +95,7 @@ function xmldb_auth_magic_upgrade($oldversion) {
         unset_config('invitationexpiry', 'auth_magic');
 
         // Magic savepoint reached.
-        upgrade_plugin_savepoint(true, 2026102400, 'auth', 'magic');
+        upgrade_plugin_savepoint(true, 2026120300, 'auth', 'magic');
     }
     return true;
 }
