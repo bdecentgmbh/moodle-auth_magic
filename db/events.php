@@ -21,6 +21,7 @@
  * @copyright  2023 bdecent gmbh <https://bdecent.de>
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 defined('MOODLE_INTERNAL') || die();
 
 $observers = [
@@ -35,5 +36,5 @@ $observers = [
     [
         'eventname' => '\core\event\user_updated',
         'callback' => '\auth_magic\event\observer::create_update_data_request',
-    ]
+    ],
 ];
